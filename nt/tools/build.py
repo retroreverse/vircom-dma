@@ -22,7 +22,7 @@ PREFIX = ROOT / 'wineprefix'
 sys.path.insert(0, str(ROOT.parent / 'tools'))
 from common import check_source, compare, message_numbers     # noqa: E402
 
-DEDOS = Path.home().joinpath('agent/dedos')
+DEDOS = Path(os.environ.get('RETRO_WORKSPACE', '.'))
 BC = DEDOS / 'research/nt-gsbl/toolchain/BC50'
 IMPLIB = DEDOS / 'research/nt-gsbl/toolchain/BC5/BIN/IMPLIB.EXE'
 RTLINC = DEDOS / 'research/nt-gsbl/toolchain/BC5/INCLUDE'

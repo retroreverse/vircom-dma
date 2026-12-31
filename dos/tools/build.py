@@ -18,7 +18,7 @@ SRC, OBJ, OUT = ROOT.parent / 'src', ROOT / 'obj', ROOT / 'out'
 sys.path.insert(0, str(ROOT.parent / 'tools'))
 from common import check_source, compare, message_numbers     # noqa: E402
 
-DEDOS = Path.home().joinpath('agent/dedos')
+DEDOS = Path(os.environ.get('RETRO_WORKSPACE', '.'))
 ICO = DEDOS / 'research/dos-ico'
 WG200 = DEDOS / 'research/wg200-patches'
 MOUNTS = {
